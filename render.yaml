@@ -1,0 +1,15 @@
+services:
+  - type: worker
+    name: yt-discord-bot
+    runtime: node
+    plan: starter
+    autoDeploy: true
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: YOUTUBE_API_KEY
+        sync: false
